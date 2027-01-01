@@ -22,7 +22,7 @@ pip==26.3.1
 
 pipx==1.22.0
 
-poetry==2.5.3
+poetry==2.5.4
 
 pre-commit==4.7.0
 
